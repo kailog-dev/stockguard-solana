@@ -1,0 +1,9 @@
+node_modules/
+.env
+keys/
+keeper/keys/
+keeper/data/
+keeper/symbols.json
+target/
+*.log
+.DS_Store

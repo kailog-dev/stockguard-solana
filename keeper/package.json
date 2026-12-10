@@ -1,0 +1,26 @@
+{
+  "name": "stockguard-solana-keeper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Keeper and CLI for the StockGuard onchain circuit breaker on Solana",
+  "scripts": {
+    "keygen": "node src/cli.mjs keygen",
+    "discover": "node src/discover.mjs",
+    "balance": "node src/cli.mjs balance",
+    "pick": "node src/cli.mjs pick",
+    "send": "node src/cli.mjs send",
+    "init": "node src/cli.mjs init",
+    "add": "node src/cli.mjs add",
+    "status": "node src/cli.mjs status",
+    "drill": "node src/cli.mjs drill",
+    "keeper": "node src/keeper.mjs",
+    "once": "node src/keeper.mjs --once",
+    "guard": "node src/guarded-tx.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.3"
+  },
+  "engines": { "node": ">=18" }
+}
