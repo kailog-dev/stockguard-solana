@@ -43,7 +43,7 @@ not drills:
 | WMTx | $107.88 | $126.22 | **−14.5%** | $13k | [3A7RyE…](https://explorer.solana.com/tx/3A7RyEF26hWvFEaJZPDyncYsmDczFtDQLgqTwoJaKi7vm3uVt5KbehremQAqtKsVr7qtbfyCrYkCjkUKdPXze9do?cluster=devnet) |
 | AMDx | $497.48 | $437.85 | **+13.6%** | $11k | [22S3hL…](https://explorer.solana.com/tx/22S3hLjcvePZaretJ3q3e4WGg537RSNftPsGovN4ALqWu1sQUVhxi5neax1xwC9Pbs4MxSQnwr8XTs6HCBTTAM9g?cluster=devnet) |
 
-*Prices and gaps in the table are as of the trip (Dec 9, 20:58 PT). The live dashboard shows the current gap, which keeps changing because the real stocks move while these DEX prices stay frozen.*
+*Prices and gaps in the table are as of the trip (Dec 10, 03:58 UTC, i.e. Dec 9, 10:58 pm US Eastern). The live dashboard shows the current gap, which keeps changing because the real stocks move while these DEX prices stay frozen.*
 
 These four stayed tripped through the next US trading session (Dec 10, market open, 3% rule):
 their DEX prices did not move while the real stocks did. Thin pools that nobody arbitrages
