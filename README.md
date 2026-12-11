@@ -76,7 +76,7 @@ numbers it can't trust; see *Known limitations*.
 
 ## Demo
 
-- Dashboard: `web/index.html?program=o4taHeoSVHTTi3yZkhZJ91m8Fyg2w5JoiJpF66Luzvu`
+- Live dashboard: https://kailog-dev.github.io/stockguard-solana/ (reads the breakers straight from devnet)
   (live breaker state, incident log read from breaker accounts, and **Try the guard**, which
   simulates a guarded trade against live devnet state)
 - Video (≤3 min): _link_
@@ -165,7 +165,7 @@ Requirements: Node 18+, the Solana CLI (for deploying), a browser.
    npm run drill -- on tslax         # force a trip for testing (flagged as a drill onchain)
    npm run drill -- off tslax
    ```
-4. **Dashboard**: open `web/index.html?program=<PROGRAM_ID>` on any static host.
+4. **Dashboard**: open `docs/index.html` on any static host (the program id is built in; override with `?program=<PROGRAM_ID>`).
 
 Tests: `cd keeper && npm test` (account layouts checked against bytes produced by the Rust
 structs, event and instruction discriminators, gap math, pool weighting and outlier removal,
@@ -197,7 +197,7 @@ name but no code; this version moves the decision onchain and blocks the trade.
 ```
 programs/stockguard_breaker/   Anchor program (lib.rs)
 keeper/                        Node keeper + CLI (discover, init, add, status, drill, keeper, guard)
-web/index.html                 Static dashboard, reads everything from Solana
+docs/index.html                Static dashboard, reads everything from Solana
 ```
 
 License: MIT
